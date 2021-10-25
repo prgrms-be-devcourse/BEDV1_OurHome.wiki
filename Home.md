@@ -1,1 +1,1 @@
-Welcome to the BEDV1_OurHome wiki!
+### 아만드팀 Wiki!
